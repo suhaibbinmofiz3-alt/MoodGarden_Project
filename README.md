@@ -1,12 +1,11 @@
 # Mood Garden
-
-![CI](https://github.com/suhaibbinmofiz3-alt/MoodGarden/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/suhaibbinmofiz3-alt/MoodGarden_Project/actions/workflows/ci.yml/badge.svg)
 
 Every mood becomes a flower. Run a 10-second face scan and the garden fills with flowers that match the moods it sees. Built with React and Supabase.
 
 ## Project structure
 ```
-MoodGarden/
+MoodGarden_Project/
 ├─ frontend/   React app (Vite): pages, components, canvas garden, face scan
 ├─ backend/    Supabase: database schema, security rules, functions, storage rules
 ├─ .github/    CI pipeline (GitHub Actions)
@@ -46,3 +45,6 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 - CD: Vercel deploys a preview for every pull request and production for every merge into `main`, using `vercel.json`.
 - Vercel environment variables: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`.
 - Workflow: branch, commit, pull request, CI passes, merge, Vercel deploys.
+  
+## Roadmap
+- Map feature coming soon.
