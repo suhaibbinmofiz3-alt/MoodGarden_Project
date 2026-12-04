@@ -26,7 +26,7 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 ## Features
 - Four visual themes: Dawn, Dusk, Midnight, Glasshouse.
 - Sign in with email and password, magic link or Google. Every garden is private to its owner. Private photo storage.
-- Animated canvas garden: growth, wind, weather that follows your recent moods, day and night, butterflies, petal bursts, "Save picture".
+- Animated canvas garden: growth, wind, weather that follows your recent moods, day and night, butterflies, petal bursts, "Save picture". The weather changes with your recent moods, such as rain for sad days and sun for happy days.
 - Face mood scan: 10 seconds, live mood label, then 40 flowers split between the moods it saw. The garden starts empty.
 - Community feed: share a plant (name and note only), report posts.
 - "Remove garden" clears all your plants so you can start over.
