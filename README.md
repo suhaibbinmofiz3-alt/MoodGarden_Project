@@ -26,7 +26,7 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 ## Features
 - Four visual themes: Dawn, Dusk, Midnight, Glasshouse.
 - Sign in with email and password, magic link or Google. Every garden is private to its owner. Private photo storage.
-- Animated canvas garden: growth, wind, weather that follows your recent moods, day and night, butterflies, petal bursts, "Save picture".
+- Animated canvas garden: growth, wind, weather that follows your recent moods, day and night, butterflies, petal bursts, "Save picture". The weather changes with your recent moods, such as rain for sad days and sun for happy days.
 - Face mood scan: 10 seconds, live mood label, then 40 flowers split between the moods it saw. The garden starts empty.
 - Community feed: share a plant (name and note only), report posts.
 - "Remove garden" clears all your plants so you can start over.
@@ -43,12 +43,12 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 ## CI/CD
 - CI: `.github/workflows/ci.yml` runs on every pull request and every push to `main`: install, test (if any), build, save `frontend/dist`.
 - CD: Vercel deploys a preview for every pull request and production for every merge into `main`, using `vercel.json`.
-- Vercel environment variables: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`.
+- Vercel environment variables: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (the publishable key).
 - Workflow: branch, commit, pull request, CI passes, merge, Vercel deploys.
+
   
 ## Roadmap
-- Map feature coming soon.
-
+- Map feature: show where moods were logged (in progress).
 
 ## Troubleshooting
 If the face scan buffer does not load, allow camera permission in your browser and refresh the page.
