@@ -45,6 +45,8 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 - CD: Vercel deploys a preview for every pull request and production for every merge into `main`, using `vercel.json`.
 - Vercel environment variables: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY`.
 - Workflow: branch, commit, pull request, CI passes, merge, Vercel deploys.
+
   
 ## Roadmap
-- Map feature coming soon.
+- Map feature: show where moods were logged (in progress).
+
