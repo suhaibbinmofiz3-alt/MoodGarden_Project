@@ -48,3 +48,7 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
   
 ## Roadmap
 - Map feature coming soon.
+
+
+## Troubleshooting
+If the face scan buffer does not load, allow camera permission in your browser and refresh the page.
