@@ -50,3 +50,5 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 ## Roadmap
 - Map feature: show where moods were logged (in progress).
 
+## Troubleshooting
+If the face scan buffer does not load, allow camera permission in your browser and refresh the page.
