@@ -47,4 +47,5 @@ Open `http://localhost:5173`. The first time, the app asks for your Supabase pro
 - Workflow: branch, commit, pull request, CI passes, merge, Vercel deploys.
   
 ## Roadmap
-- Map feature coming soon.
+- Map feature: show where moods were logged (in progress).
+
